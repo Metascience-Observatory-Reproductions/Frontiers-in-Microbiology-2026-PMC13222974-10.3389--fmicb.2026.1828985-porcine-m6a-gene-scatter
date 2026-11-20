@@ -1,0 +1,3 @@
+15 marker groups of at least 12 markers on 13 pages (4167 markers) tested against draws 0-29999 of set.seed(123); runif()
+page 10 markers 0.7x0.7 pt, 409 of them, x: windows (marker index, draw index) [(0, 10101), (6, 10107), (24, 10145), (42, 10183), (48, 10189), (60, 10221), (66, 10227), (84, 10265), (102, 10304), (138, 10382), (144, 10388), (162, 10426)]
+page 10 markers 0.7x0.7 pt, 409 of them, y: windows (marker index, draw index) [(0, 10121), (6, 10127), (24, 10165), (42, 10203), (48, 10209), (60, 10241), (66, 10247), (84, 10285), (102, 10324), (138, 10402), (144, 10408), (162, 10446)]
